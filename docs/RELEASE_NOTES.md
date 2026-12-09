@@ -43,6 +43,15 @@ Xclipse: https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_xclipse-0
 No paid services are used: GitHub Releases hosts the APK; the data packs are
 on free external mirrors. Source contains no game files.
 
+## Third-party licensing
+
+Project Resurrection’s repository is GPL-3.0, but its game APK/data are not
+part of that repository. Project_RR3’s repository is MIT; its Archive.org
+items have no `licenseurl`. **Neither publishes an explicit redistribution
+license for the APK/data.** This release is therefore a community alpha
+mirror **pending written permission**; rights holders can request removal.
+See `THIRD_PARTY_NOTICES.md` and `docs/PERMISSION_REQUEST.md`.
+
 ## Notes
 
 Play Protect may warn that the APK cannot be verified; it is locally signed,

@@ -93,4 +93,6 @@ index.html         GitHub Pages landing page
 
 ## License / disclaimer
 
-The bootstrap source and documentation are MIT-licensed. The game, its assets, and third-party components are **not** covered by that license. This project is unofficial, non-commercial, and not affiliated with or endorsed by EA or Firemonkeys. See `DISCLAIMER.md`. Rights holders can request removal.
+The bootstrap source and documentation are MIT-licensed. The game, its assets, and third-party components are **not** covered by that license. This project is unofficial, non-commercial, and not affiliated with or endorsed by EA or Firemonkeys. See `DISCLAIMER.md`.
+
+**Third-party licensing:** the base b62 APK and data mirrors do not publish an explicit redistribution license; their repositories license only code (Project Resurrection GPL-3.0, Project_RR3 MIT). The release APK is therefore a community alpha mirror pending permission. Details and the permission-request draft are in `THIRD_PARTY_NOTICES.md` and `docs/PERMISSION_REQUEST.md`. Rights holders can request removal.
