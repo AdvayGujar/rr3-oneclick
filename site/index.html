@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RR3 One-Click — offline Real Racing 3 installer</title>
+<style>
+  :root { color-scheme: dark; --bg:#07101f; --panel:#0d1b31; --text:#e6eefb; --muted:#94a3b8; --blue:#60a5fa; --green:#34d399; --amber:#fbbf24; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:radial-gradient(900px 500px at 70% -10%,#123a6b 0%,var(--bg) 55%); color:var(--text); line-height:1.55; }
+  main { max-width:960px; margin:0 auto; padding:56px 22px 70px; }
+  .eyebrow { color:var(--blue); font-weight:700; font-size:12px; letter-spacing:.18em; text-transform:uppercase; }
+  h1 { font-size:clamp(38px,7vw,68px); line-height:1.02; letter-spacing:-.04em; margin:14px 0 18px; }
+  h1 span { color:var(--blue); font-style:italic; }
+  .lead { color:var(--muted); font-size:19px; max-width:680px; }
+  .badge { display:inline-block; margin-top:18px; padding:6px 10px; border:1px solid #fbbf2455; background:#fbbf2411; color:var(--amber); border-radius:999px; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+  .actions { display:flex; gap:12px; flex-wrap:wrap; margin:32px 0 10px; }
+  .btn { display:inline-block; padding:14px 22px; border-radius:10px; font-weight:700; text-decoration:none; border:1px solid #ffffff22; }
+  .btn-primary { background:var(--blue); color:#04101f; }
+  .btn-ghost { background:#ffffff0a; color:var(--text); }
+  .small { color:var(--muted); font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin:38px 0; }
+  .card { background:linear-gradient(180deg,#ffffff0b,#ffffff04); border:1px solid #ffffff14; border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 8px; font-size:16px; }
+  .card p { margin:0; color:var(--muted); font-size:14px; }
+  h2 { margin:48px 0 14px; font-size:24px; letter-spacing:-.02em; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:10px 8px; border-bottom:1px solid #ffffff12; vertical-align:top; }
+  th { color:var(--blue); font-size:11px; text-transform:uppercase; letter-spacing:.12em; }
+  td a { color:var(--blue); }
+  code { background:#ffffff0c; padding:2px 6px; border-radius:6px; font-size:.92em; }
+  .status { display:flex; gap:10px; align-items:flex-start; padding:12px 0; border-bottom:1px solid #ffffff10; font-size:14px; }
+  .dot { width:9px; height:9px; border-radius:50%; margin-top:6px; flex:0 0 auto; }
+  .ok { background:var(--green); } .warn { background:var(--amber); } .wait { background:var(--muted); }
+  footer { margin-top:56px; padding-top:20px; border-top:1px solid #ffffff10; color:var(--muted); font-size:12px; }
+  a { color:var(--blue); }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">preservation project · android</div>
+  <h1>Real Racing 3,<br><span>offline. One app.</span></h1>
+  <p class="lead">A one-app installer for the preserved v14.0.1 build. It downloads the matching GPU data into its own app folder and launches the game. No ADB, no Shizuku, no root.</p>
+  <div class="badge">alpha — testers wanted</div>
+  <div class="actions">
+    <a class="btn btn-primary" href="https://github.com/AdvayGujar/rr3-oneclick/releases/latest/download/rr3-oneclick.apk">Download APK</a>
+    <a class="btn btn-ghost" href="https://github.com/AdvayGujar/rr3-oneclick">Source on GitHub</a>
+  </div>
+  <p class="small">~103 MB APK. First launch downloads 4.7–6.7 GB of game data from a free mirror. Use Wi-Fi.</p>
+
+  <div class="grid">
+    <div class="card"><h3>One app</h3><p>The bootstrap is part of the game package, so it can write its own <code>Android/data</code> folder without special permissions.</p></div>
+    <div class="card"><h3>Right GPU pack</h3><p>Auto-detects the GL renderer, or lets you choose Mali, Adreno, PowerVR or Xclipse. A wrong pack gives wrong textures.</p></div>
+    <div class="card"><h3>Fresh or rich</h3><p>Start a normal 0% career, or opt into a max-resources starter save. Event prize cars are won through the career.</p></div>
+  </div>
+
+  <h2>GPU data packs</h2>
+  <table>
+    <tr><th>GPU</th><th>Pack</th><th>Size</th></tr>
+    <tr><td>Mali</td><td><a href="https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_mali.zip">com.ea.games.r3_row_mali.zip</a></td><td>4.89 GB</td></tr>
+    <tr><td>Adreno</td><td><a href="https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_adreno.zip">com.ea.games.r3_row_adreno.zip</a></td><td>5.08 GB</td></tr>
+    <tr><td>PowerVR</td><td><a href="https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_powervr-002.zip">com.ea.games.r3_row_powervr-002.zip</a></td><td>6.72 GB</td></tr>
+    <tr><td>Xclipse</td><td><a href="https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_xclipse-002.zip">com.ea.games.r3_row_xclipse-002.zip</a></td><td>6.31 GB</td></tr>
+  </table>
+  <p class="small">If a mirror fails, download a pack and use <strong>“I already have the data ZIP”</strong> in the app. No paid services are required.</p>
+
+  <h2>Status</h2>
+  <div class="status"><span class="dot ok"></span><div><strong>Existing-data update on Pixel 9 (Mali)</strong><br>Tested: 8.6 GB data and save preserved; launches directly into the game.</div></div>
+  <div class="status"><span class="dot ok"></span><div><strong>Clean local-ZIP install (emulator)</strong><br>Tested: 44,750 entries / 8.2 GB extracted, marker written, game handoff.</div></div>
+  <div class="status"><span class="dot warn"></span><div><strong>DownloadManager full pack</strong><br>Alpha: progress tested; SHA/retry hardening still pending. Use the local-ZIP fallback if a download fails.</div></div>
+  <div class="status"><span class="dot warn"></span><div><strong>Adreno / PowerVR / Xclipse</strong><br>Pack URLs are live; hardware testers are needed. Reports welcome.</div></div>
+  <div class="status"><span class="dot wait"></span><div><strong>Save repair / backup UI</strong><br>Planned; back up <code>Android/data/com.ea.games.r3_row/files/doc/</code> manually.</div></div>
+
+  <h2>Notes</h2>
+  <p class="small">Android may show a Play Protect “can’t verify” warning because the APK is signed outside the Play Store. That is expected. Do not uninstall or clear game data without backing up your save. The game is offline; multiplayer and cloud services are gone.</p>
+  <p class="small">This is an unofficial preservation project, not affiliated with EA or Firemonkeys. Read the <a href="https://github.com/AdvayGujar/rr3-oneclick/blob/main/DISCLAIMER.md">disclaimer</a>.</p>
+
+  <footer>RR3 One-Click · MIT source · game assets belong to their owners · no paid hosting</footer>
+</main>
+</body>
+</html>

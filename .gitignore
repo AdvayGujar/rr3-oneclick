@@ -1,0 +1,28 @@
+# Game binaries, data packs and local builds
+*.apk
+*.zip
+*.idsig
+*.obb
+apktool.jar
+
+# Build output
+build/
+bootstrap-build/
+bootstrap-classes/
+bootstrap-dex/
+bootstrap-*-unsigned.apk
+bootstrap-*-aligned.apk
+.unsigned.apk
+.aligned.apk
+.classes/
+.dex/
+dist/
+
+# Local saves and test data
+save/
+test-data/
+test-data.zip
+*.log
+*.png
+local_server/
+.DS_Store
