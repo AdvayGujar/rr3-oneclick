@@ -7,6 +7,10 @@ and launches the game. No ADB, Shizuku, root, or manual file movement.
 **APK:** `rr3-oneclick.apk` (103 MB)
 **SHA-256:** `09cb505c2b1aadcee413dea6f0f6199d8e4399d919c441ba5b12081948dc2dc9`
 
+**Internet Archive mirror:**
+https://archive.org/details/rr3-oneclick
+https://archive.org/download/rr3-oneclick/rr3-oneclick.apk
+
 ## Status
 
 - Existing-data update tested on Pixel 9 (Mali): 8.6 GB data and save kept.

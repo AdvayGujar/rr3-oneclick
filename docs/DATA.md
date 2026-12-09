@@ -3,6 +3,9 @@
 The repository does not store game files. The app downloads the matching pack
 from free mirrors on first launch.
 
+APK mirror: https://archive.org/details/rr3-oneclick · direct:
+https://archive.org/download/rr3-oneclick/rr3-oneclick.apk
+
 | GPU | Pack | Bytes | Mirror |
 |---|---|---:|---|
 | Mali | `com.ea.games.r3_row_mali.zip` | 4,894,725,063 | https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_mali.zip |

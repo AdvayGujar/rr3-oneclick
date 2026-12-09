@@ -8,6 +8,8 @@ A one-app installer for the preserved offline Android build of **Real Racing 3 v
 
 **APK:** [Latest release](https://github.com/AdvayGujar/rr3-oneclick/releases/latest)
 
+**Internet Archive mirror:** [item](https://archive.org/details/rr3-oneclick) · [direct APK](https://archive.org/download/rr3-oneclick/rr3-oneclick.apk)
+
 The APK is ~103 MB and contains the offline-patched b62 game plus a bootstrap installer. The game data is downloaded by the app on first launch, directly into its own `Android/data` folder. **No ADB, Shizuku, root, or manual file moving.**
 
 ## How it works
