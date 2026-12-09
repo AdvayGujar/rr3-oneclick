@@ -80,7 +80,7 @@ The script decodes the base APK, injects `BootstrapActivity`, adds `classes6.dex
 bootstrap-src/     BootstrapActivity.java
 scripts/           manifest patch + reproducible build
 docs/              technical findings, installer plan, release notes
-site/              GitHub Pages landing page
+index.html         GitHub Pages landing page
 ```
 
 ## Credits
