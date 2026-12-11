@@ -39,7 +39,7 @@ If the download fails, use **I already have the data ZIP** and select a pack you
 | PowerVR | [`com.ea.games.r3_row_powervr-002.zip`](https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_powervr-002.zip) | 6.72 GB |
 | Xclipse | [`com.ea.games.r3_row_xclipse-002.zip`](https://rr3-upload.devel60.net/asset_zips/com.ea.games.r3_row_xclipse-002.zip) | 6.31 GB |
 
-The Project_RR3 preservation archive is also on [Internet Archive](https://archive.org/details/com.ea.games.r3_row_MALI_14.0.1). These are free mirrors; nothing in this project requires a paid service.
+The Project_RR3 preservation archive is also on [Internet Archive](https://archive.org/details/com.ea.games.r3_row_MALI_14.0.1). These are free mirrors; nothing in this project requires a paid service. Exact sizes and filenames are in [`docs/DATA.md`](docs/DATA.md).
 
 ## Status
 
@@ -81,9 +81,12 @@ The script decodes the base APK, injects `BootstrapActivity`, adds `classes6.dex
 ```
 bootstrap-src/     BootstrapActivity.java
 scripts/           manifest patch + reproducible build
-docs/              technical findings, installer plan, release notes
+docs/              bootstrap/build notes, data packs, licensing, release notes
 index.html         GitHub Pages landing page
 ```
+
+Testing guide: [`TESTING.md`](TESTING.md). Third-party status:
+[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
 ## Credits
 

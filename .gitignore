@@ -5,6 +5,13 @@
 *.obb
 apktool.jar
 
+# Signing material and local credentials
+*.keystore
+*.jks
+*.p12
+.ia-venv/
+.ia/
+
 # Build output
 build/
 bootstrap-build/
@@ -25,4 +32,5 @@ test-data.zip
 *.log
 *.png
 local_server/
+__pycache__/
 .DS_Store

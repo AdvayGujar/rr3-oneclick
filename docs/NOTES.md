@@ -1,6 +1,8 @@
 # Real Racing 3 preservation — technical findings
 
-Date: 2026-12-03
+Historical build log (2026-12-03). Current installer design is in
+`BOOTSTRAP.md`; this file keeps the manual-patching findings that led to it.
+
 Device: Google Pixel 9 (`tokay`), Android 17 / SDK 37, arm64-v8a, Mali GPU
 Game: Real Racing 3 v14.0.1 (versionCode 14001), package `com.ea.games.r3_row`
 
@@ -149,46 +151,6 @@ python3 rr3-tools/tools/rr3_cars.py list character.2.dat
   It is the source for any “special car” that turns out not to be purchasable
   or winnable; adding one to a fresh save needs an extra slot, which the tool
   cannot create.
-
-## Artifacts kept
-
-Mac (`~/rr3`):
-- `Real Racing 3.apk` — original Project_RR3 APK (checksum `724103…c9c5`)
-- `com.ea.games.r3_row_MALI.zip` — original 5.8 GB data archive, verified
-- `rr3-b62-forced-signed.apk` — installed b62 APK
-- `rr3-oneclick.apk` — one-app bootstrap MVP (same package/key)
-- `bootstrap-src/` — BootstrapActivity Java source
-- `BOOTSTRAP.md` / `INSTALLER_PLAN.md` — MVP status and full installer plan
-- `apktool.jar` — APK decode/rebuild tool
-- `rr3.keystore`
-- `rr3-tools/` — Project Resurrection save/data tools
-- `save/fresh/` — current 0% career saves
-- `save/allcars/` — 100% all-cars save + full `doc` backup
-- helper scripts: `b62_delta.py`, `extract_gui_assets.py`,
-  `extract_delta_rest.py`, `remote_zip_mb.py`, download/push scripts
-- `README.md` — user-facing setup
-
-Phone:
-- Installed game + 8.6 GB data
-- `files/doc/character.2.dat` — active fresh save
-- `files/doc-allcars-backup/` — 100% doc backup
-- `files/.depot/character.2.dat.allcars` / `.bak.allcars`
-
-## Future one-click installer idea
-
-Package:
-1. b62 APK already patched + signed with a fixed preservation key.
-2. b62 Mali/Adreno data ZIP (same build) so no delta/274 MB step is needed.
-3. A small Android/Termux or desktop script that:
-   - installs APK via `adb install` / Shizuku,
-   - extracts ZIP directly into `Android/data/com.ea.games.r3_row`,
-   - applies `chmod -R a+rX`,
-   - optionally installs a chosen save (fresh/all-cars),
-   - verifies SHA-256 of APK and ZIP.
-4. Avoid mixing Project_RR3 APK with b62 data or vice versa; the asset list
-   hash mismatch is what triggers the download prompt.
-5. Warn about Play Protect (“can’t verify”) and never update from Play Store;
-   signature changes wipe Android/data.
 
 ## URLs / checksums
 
